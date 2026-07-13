@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Using AI Responsibly at School</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+  <style>
+    iframe { border: none; }
+    .reveal {
+      background: linear-gradient(180deg, #0d0d0d, #1a1a1a);
+    }
+    .reveal pre {
+      font-size: 0.7em;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+
+    <!-- 1: TITLE -->
+    <section data-background-gradient="linear-gradient(180deg, #0d0d0d, #2a1f33)">
+      <h1>Using AI Responsibly</h1>
+      <h3>at School</h3>
+    </section>
+
+
+    <!-- 2: THREE MODES -->
+    <section>
+      <h2>AI ROLE</h2>
+      <table style="width:100%; font-size:0.75em; border-collapse:collapse;">
+        <tr>
+          <th style="color:#ff4444; padding:0.5em;">🧑‍✈️ Pilot</th>
+          <th style="color:#44ff44; padding:0.5em;">🤝 Co-Pilot ✅</th>
+          <th style="color:#ff9944; padding:0.5em;">🤖 Autopilot ❌</th>
+        </tr>
+        <tr>
+          <td style="text-align:center; padding:0.5em; color:#aaa;"></td>
+          <td style="text-align:center; padding:0.5em;"></td>
+          <td style="text-align:center; padding:0.5em; color:#aaa;"></td>
+        </tr>
+      </table>
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/8/88/Cockpit_of_NASA_515_Flying_Laboratory.jpg"
+        alt="Two pilots in a cockpit side by side"
+        style="width:70%; border-radius:6px;"
+      />
+    </section>
+
+    <!-- 4: AI TUTOR -->
+    <section>
+      <h2>AI as a Personal Tutor</h2>
+      <p class="fragment">Available 24/7</p>
+      <p class="fragment">No judgment</p>
+      <br>
+      <p class="fragment" style="color:#ffcc00; font-size:0.9em;">The goal is to <strong>learn</strong>, not just to get the answer.</p>
+    </section>
+
+
+    <!-- 5: STOP GUARDS -->
+    <section>
+      <h2>Stop Guards</h2>
+      <p class="fragment" style="font-size:0.8em;">Tell AI to <strong>pause</strong> and wait for you to think first.</p>
+      <pre class="fragment"><code>I need to solve: 2x² + 5x − 3 = 0
+My values: a=2, b=5, c=−3
+
+🛑 STOP. Do NOT calculate b²−4ac for me.
+Wait for my answer. Then check if I am correct.</code></pre>
+    </section>
+
+
+    <!-- 6: MORE TUTOR USES -->
+    <section>
+      <h2>More Ways to Learn with AI</h2>
+      <ul style="font-size:0.82em; line-height:2em;">
+        <li class="fragment">✏️ <strong>Grammar</strong> — "Why is this sentence wrong? What is the rule?"</li>
+        <li class="fragment">📖 <strong>Vocabulary</strong> — "Give me 5 synonyms for 'happy' with examples."</li>
+        <li class="fragment">📄 <strong>Summarise</strong> — Ask for a summary, then check against the original.</li>
+        <li class="fragment">🧪 <strong>Study Quiz</strong> — Paste your notes → "Create a 10-question quiz."</li>
+      </ul>
+    </section>
+
+
+    <!-- 7: PROMPT INTRO -->
+    <section>
+      <h2>Prompt Engineering</h2>
+      <p class="fragment">A <strong>prompt</strong> is what you type to AI.</p>
+      <p class="fragment" style="color:#aaa; font-size:0.85em;">A better prompt = a better answer.</p>
+      <br>
+      <table class="fragment" style="width:90%; font-size:0.75em; margin:0 auto; border-collapse:collapse;">
+        <tr>
+          <td style="color:#ff4444; padding:0.5em; border:1px solid #444;">❌ "english exam help"</td>
+          <td style="color:#aaa; padding:0.5em; border:1px solid #444;">AI has no idea who you are or what you need.</td>
+        </tr>
+        <tr class="fragment">
+          <td style="color:#44ff44; padding:0.5em; border:1px solid #444;">✅ Role + Context + Task + Output</td>
+          <td style="color:#aaa; padding:0.5em; border:1px solid #444;">AI knows exactly how to help you.</td>
+        </tr>
+      </table>
+    </section>
+
+
+    <!-- 8: FULL EXAMPLE PROMPT -->
+    <section>
+      <h2>A Good Prompt</h2>
+      <pre><code>ROLE:    You are an English teacher for a student in Spain.
+
+CONTEXT: I am preparing for my English exam next week.
+The exam is on giving directions in English.
+
+TASK:    Create a short quiz about giving directions in English.
+
+SAFETY:  If you do not know something, say "I don't know."
+
+OUTPUT:  10 questions. One sentence each. Keep it simple.</code></pre>
+    </section>
+
+
+    <!-- 9: PROMPT BREAKDOWN -->
+    <section>
+      <h2>Breaking It Down</h2>
+      <ul style="font-size:0.8em; line-height:2.2em;">
+        <li class="fragment"><strong style="color:#44ff44;">ROLE</strong> &nbsp;— Give AI a job. Tell it who it is, and who you are.</li>
+        <li class="fragment"><strong style="color:#00ccff;">CONTEXT</strong> &nbsp;— More details: level, subject, situation.</li>
+        <li class="fragment"><strong style="color:#ffcc00;">TASK</strong> &nbsp;— Be specific. One clear thing to do.</li>
+        <li class="fragment"><strong style="color:#ff8800;">SAFETY</strong> &nbsp;— "Say I don't know" reduces made-up answers.</li>
+        <li class="fragment"><strong style="color:#cc88ff;">OUTPUT</strong> &nbsp;— Tell AI how to format the answer.</li>
+      </ul>
+    </section>
+
+
+    <!-- 10: ITERATE AND VERIFY -->
+    <section>
+      <h2>Iterate · Verify</h2>
+      <table style="width:100%; font-size:0.82em;">
+        <tr>
+          <td style="padding:0.8em; vertical-align:top; width:50%;">
+            <p style="color:#00ccff;"><strong>🔄 Iterate</strong></p>
+            <p>The first answer is not always best.<br>
+            Ask follow-up questions.<br>
+            <em style="color:#aaa;">"Make it simpler." · "Another example."</em></p>
+          </td>
+          <td style="padding:0.8em; vertical-align:top;">
+            <p style="color:#ff8800;"><strong>✅ Always Verify</strong></p>
+            <p>AI can be wrong.<br>
+            Check with your textbook,<br>your teacher, or trusted websites.</p>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+
+    <!-- 11: SYSTEM PROMPTS -->
+    <section>
+      <h2>System Prompts</h2>
+      <p style="font-size:0.72em; color:#aaa;">Set before you start chatting</p>
+      <pre><code>-- Study Helper --
+You are my English study helper.
+Never give me direct answers.
+Ask me guiding questions first. I am A1 level.
+
+-- Grammar Coach --
+When I write a sentence, tell me if it is correct.
+If it is wrong, explain WHY. Do not fix it for me.
+Ask me to try again.
+
+-- Anti-Hallucination --
+Only answer things you are sure about.
+If you are not sure, say: "Please verify this."</code></pre>
+    </section>
+
+
+    <!-- 12: KEY RULES -->
+    <section data-background-gradient="linear-gradient(180deg, #0d0d0d, #2a1f33)">
+      <h2>5 Golden Rules</h2>
+      <ol style="font-size:0.82em; line-height:2em;">
+        <li>🤝 <strong>Co-Pilot</strong>, not Autopilot — you are always in control.</li>
+        <li>🛑 <strong>Stop Guards</strong> — think first, check with AI after.</li>
+        <li>⚙️ <strong>Good Prompts</strong> — Role + Context + Task + Output.</li>
+        <li>🔄 <strong>Iterate</strong> — ask follow-up questions.</li>
+        <li>✅ <strong>Verify</strong> — AI can be wrong. Always check.</li>
+      </ol>
+    </section>
+
+
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true,
+    slideNumber: true,
+    controls: false,
+    progress: false
+  });
+</script>
+</body>
+</html>
